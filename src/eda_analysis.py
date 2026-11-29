@@ -1,4 +1,3 @@
-
 import os
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -242,3 +241,6 @@ print("Average Transaction Value:", round(average_transaction, 2))
 print("\nAll charts and reports saved in outputs/")
 
 print("\nThank you for running Retail Sales Analysis!")
+
+
+#
