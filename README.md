@@ -1,10 +1,10 @@
-# Retail Sales Analysis Using Python
+# Retail Sales Analysis Usin# Retail Sales Analysis Using Python
 
 ## Project Overview
 
-This project analyzes retail sales data using Python to identify sales trends, customer purchasing behavior, and product category performance.
+This project explores retail sales data using Python to identify sales trends, understand customer purchasing behavior, and evaluate product category performance.
 
-The analysis uses a dataset containing 1,000 transactions and 9 columns.
+The analysis uses a dataset containing **1,000 retail transactions and 9 columns**. Through data cleaning, exploratory data analysis (EDA), and data visualization, the project uncovers meaningful patterns and generates business insights.
 
 ## Tools and Technologies
 
@@ -19,69 +19,85 @@ The analysis uses a dataset containing 1,000 transactions and 9 columns.
 ## Project Objectives
 
 1. Clean and validate retail sales data.
-2. Inspect dataset structure and quality.
-3. Analyze overall revenue and transactions.
+2. Inspect dataset structure and data quality.
+3. Analyze total revenue and transaction performance.
 4. Identify top-performing product categories.
-5. Compare revenue by gender.
+5. Compare revenue by customer gender.
 6. Analyze monthly sales trends.
-7. Understand customer demographics.
+7. Explore customer demographics and purchasing behavior.
 8. Create visualizations to communicate business insights.
+
+## Dataset Description
+
+The dataset contains 1,000 retail transactions and 9 columns with information about customer demographics, product categories, transaction dates, quantities, and sales amounts.
+
+The data was reviewed and validated to ensure consistency before performing the analysis.
+
+### Data Quality Checks
+
+The cleaning process included checking for:
+
+- Missing values
+- Duplicate records
+- Invalid transaction dates
+- Invalid quantities
+- Invalid prices
+- Invalid customer ages
+- Transaction amount consistency
 
 ## Key Findings
 
-- Total Revenue: $456,000
-- Total Transactions: 1,000
-- Average Transaction Value: $456
-- Highest Revenue Category: Electronics ($156,905)
-- Highest Revenue Month: May 2023 ($53,150)
-- Highest Revenue Customer Age Group: 51–60 ($100,085)
-- Highest Quantity Sold: Clothing (894 units)
-- Female Customer Revenue: $232,840
-- Male Customer Revenue: $223,160
+The analysis produced the following results:
 
-## Data Quality
+| Metric | Result |
+|---|---:|
+| Total Revenue | $456,000 |
+| Total Transactions | 1,000 |
+| Average Transaction Value | $456 |
+| Highest Revenue Category | Electronics ($156,905) |
+| Highest Revenue Month | May 2023 ($53,150) |
+| Highest Revenue Age Group | 51–60 ($100,085) |
+| Highest Quantity Sold | Clothing (894 units) |
+| Female Customer Revenue | $232,840 |
+| Male Customer Revenue | $223,160 |
 
-The dataset contains 1,000 records and 9 columns.
+## Exploratory Data Analysis
 
-The cleaning process checked:
-- Missing values
-- Duplicate records
-- Invalid dates
-- Invalid quantities
-- Invalid prices
-- Invalid ages
-- Transaction amount consistency
+The project examines several aspects of retail performance:
+
+- Revenue by product category
+- Revenue by customer gender
+- Revenue by customer age group
+- Customer distribution by age group
+- Quantity sold by product category
+- Monthly revenue and transaction trends
+
+## Data Visualizations
+
+The analysis includes charts created with Matplotlib and Seaborn to communicate patterns and trends.
+
+Visualizations include:
+
+- Category sales
+- Gender sales
+- Monthly sales
+- Age group sales
+- Category quantity sold
+
+## Business Recommendations
+
+Based on the analysis, the following recommendations were identified:
+
+1. **Inventory Management:** Maintain appropriate inventory levels for Electronics and Clothing due to their strong sales performance.
+2. **Category Growth:** Explore marketing strategies and product opportunities to increase Beauty category sales.
+3. **Seasonal Performance:** Investigate the factors contributing to May 2023's high sales performance.
+4. **Customer Segmentation:** Develop targeted marketing strategies based on customer age groups and purchasing behavior.
+5. **Data Investigation:** Examine the unusually low January 2024 transaction count before drawing conclusions about monthly sales performance.
 
 ## Project Structure
 
+```text
 retail_sales_analysis/
-=======
-# Retail Sales Analysis
-
-## About the Project
-
-This is a beginner-level data analysis project using a retail sales dataset. The goal of this project is to explore sales data, understand customer purchasing behavior, and identify sales trends using Python.
-
-## Objectives
-
-- Clean and prepare the sales dataset.
-- Analyze sales and revenue.
-- Understand customer behavior by age group and gender.
-- Compare sales across product categories.
-- Analyze monthly sales trends.
-- Create charts to present the results.
-
-## Tools Used
-
-- Python
-- Pandas
-- Matplotlib
-- NumPy
-- Git and GitHub
-
-## Project Structure
-
-Retail-Sales-Analysis/
 │
 ├── data/
 │   └── retail_sales.csv
@@ -94,79 +110,70 @@ Retail-Sales-Analysis/
 │   ├── monthly_sales.png
 │   ├── age_group_sales.png
 │   └── category_quantity.png
-=======
-├── outputs/
-│   ├── CSV files
-│   └── Charts and visualizations
 │
 ├── src/
-│   ├── data_cleaning.py
 │   ├── data_inspection.py
+│   ├── data_cleaning.py
 │   └── eda_analysis.py
 │
+├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
 
-## Business Recommendations
-
-1. Maintain strong inventory levels for Electronics and Clothing.
-2. Explore opportunities to increase Beauty category sales.
-3. Investigate the factors behind May 2023's strong sales.
-4. Develop marketing strategies for different customer age groups.
-5. Investigate the unusually low January 2024 transaction count before comparing monthly performance.
-
-## Conclusion
-
-This project demonstrates the use of Python for data cleaning, exploratory data analysis, business insight generation, and data visualization.
-
-The findings provide useful insights into retail revenue, product performance, and customer purchasing behavior.
-=======
-├── .gitignore
-├── README.md
-└── requirements.txt
-
-## Project Steps
-
-1. **Data Inspection** – Checked the dataset and reviewed the available information.
-2. **Data Cleaning** – Cleaned and prepared the data for analysis.
-3. **Data Analysis** – Explored sales, revenue, customers, and product categories.
-4. **Data Visualization** – Created charts to better understand the results.
-
-## Analysis
-
-In this project, I analyzed:
-
-- Sales by gender
-- Revenue by age group
-- Number of customers by age group
-- Sales by product category
-- Quantity sold by category
-- Monthly revenue and transactions
+*Note: This structure represents the intended organization. Adjust it to match the actual files and folders in the repository.*
 
 ## How to Run the Project
 
-Install the required libraries:
+### 1. Clone the repository
 
+```bash
+git clone https://github.com/arletttte/retail-sales-analysis.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd retail-sales-analysis
+```
+
+### 3. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-Run the Python files:
+### 4. Run the analysis scripts
 
+```bash
 python src/data_inspection.py
+```
+
+```bash
 python src/data_cleaning.py
+```
+
+```bash
 python src/eda_analysis.py
+```
 
 ## What I Learned
 
-Through this project, I practiced:
+Through this project, I gained practical experience in:
 
-- Cleaning and organizing data using Python.
-- Working with Pandas.
+- Cleaning and validating datasets using Python.
+- Manipulating data with Pandas and NumPy.
 - Performing exploratory data analysis (EDA).
-- Creating charts using Matplotlib.
-- Understanding sales trends and customer behavior.
-- Using Git and GitHub to manage a project.
+- Identifying sales trends and customer purchasing patterns.
+- Creating visualizations using Matplotlib and Seaborn.
+- Translating analytical findings into business recommendations.
+- Managing projects using Git and GitHub.
 
+## Conclusion
+
+This project demonstrates the application of Python in data cleaning, exploratory data analysis, and data visualization.
+
+By examining retail transactions, customer demographics, and product performance, the analysis provides insights into revenue trends and purchasing behavior that can support data-driven business decisions.
 ## Author
 
 Arlette 
