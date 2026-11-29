@@ -1,4 +1,4 @@
-# Retail Sales Analysis Usin# Retail Sales Analysis Using Python
+# Retail Sales Analysis Using Retail Sales Analysis Using Python
 
 ## Project Overview
 
