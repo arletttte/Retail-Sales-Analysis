@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Retail Sales Analysis Using Python
 
 ## Project Overview
@@ -55,7 +54,6 @@ The cleaning process checked:
 
 ## Project Structure
 
-```text
 retail_sales_analysis/
 =======
 # Retail Sales Analysis
@@ -83,14 +81,11 @@ This is a beginner-level data analysis project using a retail sales dataset. The
 
 ## Project Structure
 
-```text
 Retail-Sales-Analysis/
->>>>>>> 354edcab23e41b9bf3cec75170b9c576eb14f1bd
 │
 ├── data/
 │   └── retail_sales.csv
 │
-<<<<<<< HEAD
 ├── notebooks/
 │
 ├── outputs/
@@ -103,14 +98,12 @@ Retail-Sales-Analysis/
 ├── outputs/
 │   ├── CSV files
 │   └── Charts and visualizations
->>>>>>> 354edcab23e41b9bf3cec75170b9c576eb14f1bd
 │
 ├── src/
 │   ├── data_cleaning.py
 │   ├── data_inspection.py
 │   └── eda_analysis.py
 │
-<<<<<<< HEAD
 ├── requirements.txt
 └── README.md
 ```
@@ -132,7 +125,6 @@ The findings provide useful insights into retail revenue, product performance, a
 ├── .gitignore
 ├── README.md
 └── requirements.txt
-```
 
 ## Project Steps
 
@@ -156,17 +148,13 @@ In this project, I analyzed:
 
 Install the required libraries:
 
-```bash
 pip install -r requirements.txt
-```
 
 Run the Python files:
 
-```bash
 python src/data_inspection.py
 python src/data_cleaning.py
 python src/eda_analysis.py
-```
 
 ## What I Learned
 
@@ -181,7 +169,6 @@ Through this project, I practiced:
 
 ## Author
 
-Arlette V
+Arlette 
 
 Beginner Data Analyst | Learning Python, Data Analysis, and Data Visualization
->>>>>>> 354edcab23e41b9bf3cec75170b9c576eb14f1bd
